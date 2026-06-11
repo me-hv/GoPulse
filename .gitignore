@@ -1,0 +1,7 @@
+# Compiled binaries
+*.exe
+gopulse
+
+# Export result logs
+gopulse-results-*.json
+gopulse-results-*.csv
